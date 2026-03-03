@@ -1,0 +1,183 @@
+/* Base Footer Styles */
+.footer {
+    background-color: #001f3f; /* Navy Blue */
+    color: #fff;
+    padding: 2rem 1rem;
+    position: relative;
+    font-family: 'Helvetica', Arial, sans-serif;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Footer Top - Grid Layout */
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Branding */
+  .footer-brand .footer-logo {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #FFD700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .footer-tagline {
+    color: #ccc;
+    font-size: 0.95rem;
+  }
+  
+  /* Column Titles */
+  .footer-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  
+  /* Lists */
+  .footer-list,
+  .footer-social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-list li,
+  .footer-social-list li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Footer Links */
+  .footer-link {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-link:hover {
+    color: #FFD700;
+  }
+  
+  /* Social Media Links */
+  .footer-social-link {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-social-link:hover {
+    color: #FFD700;
+  }
+  
+  .footer-social-link i {
+    margin-right: 0.5rem;
+    font-size: 1.1rem;
+  }
+  
+  /* Footer Bottom */
+  .footer-bottom {
+    border-top: 1px solid #003366;
+    padding-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  
+  /* Floating FAQ Bot */
+  .faq-bot {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+  }
+  
+  .faq-bot-btn {
+    background-color: #FFD700;
+    border: none;
+    border-radius: 50%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+  }
+  
+  .faq-bot-btn:hover {
+    background-color: #e6c200;
+  }
+  
+  /* FAQ Chat Box */
+  .faq-chat {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    bottom: 60px;
+    right: 0;
+    width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+  }
+  
+  .faq-chat.open {
+    display: flex;
+  }
+  
+  .faq-chat-header {
+    background-color: #003366;
+    color: #fff;
+    padding: 0.75rem;
+    font-weight: bold;
+  }
+  
+  .faq-chat-body {
+    padding: 0.75rem;
+    background-color: #f9f9f9;
+    color: #333;
+    height: 150px;
+    overflow-y: auto;
+  }
+  
+  .faq-chat-footer {
+    display: flex;
+    border-top: 1px solid #ccc;
+  }
+  
+  .faq-chat-input {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+  }
+  
+  .faq-chat-send {
+    background-color: #FFD700;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .faq-chat-send:hover {
+    background-color: #e6c200;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .footer-top {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+  }
+  

@@ -1,0 +1,18 @@
+/* Content */
+.admin-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.main-content {
+    margin-left: 240px;
+    margin-top:30px;
+    padding: 2rem;
+   
+}
+@media(max-width: 768px){
+    .main-content{
+        width:100%;
+        margin-left:0;
+    }
+}

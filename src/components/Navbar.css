@@ -1,0 +1,245 @@
+/* Navbar Base Styles */
+.navbar {
+    background: linear-gradient(90deg, #001f3f, #003366);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 100;
+  }
+  
+  .navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Logo & Restaurant Icon */
+  .navbar-logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-logo {
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    background: linear-gradient(45deg, #FFD700, #FF8C00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-right: 0.5rem;
+    position: relative;
+    animation: logoAnim 5s linear infinite;
+  }
+  
+  @keyframes logoAnim {
+    0% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.1) rotate(5deg); }
+    100% { transform: scale(1) rotate(0deg); }
+  }
+  
+  .restaurant-icon {
+    font-size: 1.8rem;
+    color: #FFD700;
+    animation: iconBounce 3s ease-in-out infinite;
+  }
+  
+  @keyframes iconBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  
+  /* Navbar Menu Styles */
+  .navbar-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navbar-item {
+    position: relative;
+    margin-left: 1.5rem;
+  }
+  
+  .navbar-link,
+  .navbar-profile {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-link:hover,
+  .navbar-profile:hover {
+    color: #FFD700;
+  }
+  
+  /* Profile Button */
+  .navbar-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .navbar-inner{
+    display:flex;
+  }
+  /* Dropdown Menu Styles */
+  .dropdown-menu {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background-color: #001f3f;
+    padding: 0.5rem 0;
+    border-radius: 4px;
+    min-width: 180px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 10;
+  }
+  
+  .navbar-item.dropdown:hover > .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Nested Dropdown Styles */
+  .nested-dropdown {
+    position: relative;
+  }
+  
+  .nested-menu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #001f3f;
+    padding: 0.5rem 0;
+    border-radius: 4px;
+    min-width: 160px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    margin-left: 1px;
+    z-index: 10;
+  }
+  
+  .nested-dropdown:hover > .nested-menu {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Dropdown Link Styles */
+  .dropdown-link {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dropdown-link:hover {
+    background-color: rgba(255, 215, 0, 0.2);
+  }
+  
+  /* Icon Styles for Contact Options */
+  .icon {
+    margin-right: 0.5rem;
+    vertical-align: middle;
+    font-size: 1rem;
+  }
+  
+  /* Dark Mode Toggle Styles */
+  .dark-mode-toggle {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 1rem;
+    transition: color 0.3s ease;
+  }
+  
+  .dark-mode-toggle:hover {
+    color: #FFD700;
+  }
+  
+  /* Dark Mode Overrides */
+  .dark-mode {
+    background-color: #121212;
+    color: #f0f0f0;
+  }
+  
+  .dark-mode .navbar-link,
+  .dark-mode .dropdown-link,
+  .dark-mode .navbar-profile {
+    color: #f0f0f0;
+  }
+  
+  .dark-mode .navbar-link:hover,
+  .dark-mode .dropdown-link:hover,
+  .dark-mode .navbar-profile:hover {
+    color: #FFD700;
+  }
+  /* Navbar.css */
+
+/* Hide menu icon on desktop */
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar-menu {
+    display: none;
+    flex-direction: column;
+    background: linear-gradient(90deg, #001f3f, #003366);
+    position: absolute;
+    top: 70px;
+    left: 0px;
+    text-align:left;
+    width: 100%;
+    z-index: 999;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  .navbar-inner{
+    position:relative;
+    left:-100px;
+    flex-direction: column;
+  }
+  .navbar-menu.active {
+    display: flex;
+  }
+
+  .navbar-item {
+    margin: 10px 0;
+    /* background:#003366; */
+    padding:5px;
+  }
+
+  .dropdown-menu {
+    position: absolute;
+    background: #001f3f;
+    box-shadow: none;
+    margin:-2px;
+  }
+
+  .nested-menu {
+    padding-left: 1px;
+  }
+}

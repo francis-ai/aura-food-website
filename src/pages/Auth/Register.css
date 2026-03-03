@@ -1,0 +1,141 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Helvetica', Arial, sans-serif;
+  }
+  
+  /* Container */
+  .signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    padding: 2rem;
+  }
+  
+  /* Login Card */
+  .signup-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Logo */
+  .signup-logo h1 {
+    font-size: 2.5rem;
+    color: #1a2a6c;
+    margin: 0;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+  
+  /* Tagline */
+  .signup-tagline {
+    font-size: 1rem;
+    color: #555;
+    margin: 1rem 0 2rem;
+  }
+  
+  /* Form */
+  .signup-form input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .signup-btn {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #1a2a6c;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .signup-btn:hover {
+    background-color: #0d1a45;
+  }
+  
+  /* Social Login */
+  .social-signup {
+    margin-top: 1.5rem;
+  }
+  
+  .social-signup button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+  }
+  
+  .google-signup {
+    background-color: #db4437;
+    color: #fff;
+  }
+  
+  .google-signup:hover {
+    background-color: #c33d2f;
+  }
+  
+  .facebook-signup {
+    background-color: #3b5998;
+    color: #fff;
+  }
+  
+  .facebook-signup:hover {
+    background-color: #334b84;
+  }
+  
+  .social-signup button svg {
+    margin-right: 0.5rem;
+  }
+  
+  /* Footer Note */
+  .signup-footer {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+  }
+  
+  .signup-footer a {
+    color: #1a2a6c;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .signup-footer a:hover {
+    text-decoration: underline;
+  }
+  .error-message{
+    color:#b21f1f;
+    padding-bottom:10px;
+    font-weight:bold;
+  }

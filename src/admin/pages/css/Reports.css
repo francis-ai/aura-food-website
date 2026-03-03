@@ -1,0 +1,109 @@
+/* Content */
+.admin-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.main-content {
+    margin-left: 240px;
+    margin-top:30px;
+    padding: 2rem;
+   
+}
+
+.support-admin-container {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .ticket-list {
+    flex: 1;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    height: 500px;
+    overflow-y: auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  
+  .ticket-list ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .ticket-list li {
+    padding: 0.5rem;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+  }
+  
+  .ticket-list li:hover {
+    background-color: #f0f4f9;
+  }
+  
+  .ticket-details {
+    flex: 2;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  
+  .message-thread {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.5rem;
+    background: #f9f9f9;
+  }
+  
+  .message {
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 6px;
+  }
+  
+  .user-msg {
+    background-color: #eef;
+    align-self: flex-start;
+  }
+  
+  .admin-msg {
+    background-color: #dfd;
+    align-self: flex-start;
+    /* text-align: right; */
+  }
+  
+  .ticket-details textarea {
+    resize: none;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 0.5rem;
+  }
+  
+  .ticket-details .submit-btn {
+    align-self: flex-end;
+  }
+  .close-btn {
+    background-color: #dc2626;
+    color: white;
+    margin-left: 10px;
+  }
+  .close-btn:hover {
+    background-color: #b11616;
+    color:white;
+  }
+  
+  
+@media(max-width: 768px){
+    .main-content{
+        width:100%;
+        margin-left:0;
+    }
+}

@@ -1,0 +1,142 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Helvetica', Arial, sans-serif;
+  }
+  
+  /* Container */
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    padding: 2rem;
+  }
+  
+  /* Login Card */
+  .login-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Logo */
+  .login-logo h1 {
+    font-size: 2.5rem;
+    color: #1a2a6c;
+    margin: 0;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+  
+  /* Tagline */
+  .login-tagline {
+    font-size: 1rem;
+    color: #555;
+    margin: 1rem 0 2rem;
+  }
+  
+  /* Form */
+  .login-form input {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .login-btn {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #1a2a6c;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .login-btn:hover {
+    background-color: #0d1a45;
+  }
+  
+  /* Social Login */
+  .social-login {
+    margin-top: 1.5rem;
+  }
+  
+  .social-login button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+  }
+  
+  .google-login {
+    background-color: #db4437;
+    color: #fff;
+  }
+  
+  .google-login:hover {
+    background-color: #c33d2f;
+  }
+  
+  .facebook-login {
+    background-color: #3b5998;
+    color: #fff;
+  }
+  
+  .facebook-login:hover {
+    background-color: #334b84;
+  }
+  
+  .social-login button svg {
+    margin-right: 0.5rem;
+  }
+  
+  /* Footer Note */
+  .login-footer {
+    font-size: 0.9rem;
+    margin-top: 1rem;
+  }
+  
+  .login-footer a {
+    color: #1a2a6c;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .login-footer a:hover {
+    text-decoration: underline;
+  }
+  .error-message {
+    color: red;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  

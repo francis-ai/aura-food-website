@@ -1,0 +1,22 @@
+.offers-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.offers-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.offers-table th,
+.offers-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  vertical-align: top;
+}
+
+.offers-table th {
+  background-color: #f0f0f0;
+}

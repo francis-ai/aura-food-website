@@ -1,0 +1,22 @@
+.Alert-container {
+    background: linear-gradient(90deg, #001f3f, #003366);
+    padding:20px 40px;
+    margin: 10px 0;
+}
+.Alert-container h1 {
+    color:white;
+    font-weight:600;
+    font-size:1.5rem;
+    text-align:center;
+    animation: scroll-left 12s linear infinite;
+}
+
+/* Animation to scroll the container */
+  @keyframes scroll-left {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }

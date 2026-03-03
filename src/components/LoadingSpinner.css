@@ -1,0 +1,21 @@
+/* Tailwind config */
+@layer components {
+    .bg-dark-blue { background: #0A1F3A; }
+    .bg-gold { background: #FFD700; }
+  
+    .spinner {
+      @apply relative w-8 h-8;
+    }
+    
+    .double-bounce1, .double-bounce2 {
+      @apply absolute w-full h-full rounded-full bg-gold opacity-60;
+      animation: sk-bounce 2.0s infinite ease-in-out;
+    }
+    
+    .double-bounce2 { animation-delay: -1.0s; }
+  
+    @keyframes sk-bounce {
+      0%, 100% { transform: scale(0.0); }
+      50% { transform: scale(1.0); }
+    }
+  }

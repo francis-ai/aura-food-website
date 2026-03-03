@@ -1,0 +1,218 @@
+.product-detail-wrapper {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .product-detail {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .checkout-section{
+    width:100%;
+  }
+  .product-image-section {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+  }
+  
+  .product-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .product-info-section {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .product-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .product-type {
+    font-style: italic;
+    font-size:1.2rem;
+    color: #777;
+    margin-bottom: 10px;
+  }
+  
+  .product-description {
+    color: #404040;
+    padding-bottom: 30px;
+    font-size:1rem;
+  }
+  .product-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1a365d;
+    margin-bottom: 20px;
+  }
+  
+  .per-plate {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .quantity-control {
+    margin-bottom: 20px;
+  }
+  
+  .quantity-control label {
+    font-weight: 500;
+    margin-right: 10px;
+  }
+  
+  .quantity-control input {
+    width: 80px;
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .product-total {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  
+  .primary-btn {
+    padding: 12px 25px;
+    background-color: #1a365d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .primary-btn:hover {
+    background-color: #0a192f;
+  }
+  
+  .delivery-section {
+    margin-top: 30px;
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .delivery-section textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  /* Input container */
+.new-address-form,
+.checkout-form {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Input and textarea styling */
+.new-address-form input,
+.checkout-form input,
+.checkout-form textarea {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+.date {
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+.new-address-form input:focus,
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  border-color: #1a365d;
+  outline: none;
+}
+
+/* Textarea styling */
+.checkout-form textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+}
+
+/* Label styling (if needed later) */
+.form-label {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+/* Section headers */
+.delivery-section h3 {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Button styles */
+.primary-btn,
+.secondary-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.package-banner {
+  background-color: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
+
+.pkg-dish-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.pkg-dish-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 340px;
+  background: white;
+  transition: box-shadow 0.3s;
+}
+
+.pkg-dish-card:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.pkg-dish-details-section {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+
+

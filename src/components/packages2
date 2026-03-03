@@ -1,0 +1,65 @@
+import React from 'react';
+import './Packages.css';
+import teamFeastImg from '../assets/food-package.jpeg';
+import partyPlatterImg from '../assets/food-package.jpeg';
+import familyFeastImg from '../assets/food-package.jpeg';
+import megaMealImg from '../assets/food-package.jpeg';
+
+const packages = [
+  {
+    id: 1,
+    name: 'Team Feast',
+    category: 'Corporate & Office',
+    description: 'Perfect for office meetings, team lunches, and staff appreciation events. Feeds 10–25 people.',
+    image: teamFeastImg,
+  },
+  {
+    id: 2,
+    name: 'Party Platter',
+    category: 'Birthday & Celebrations',
+    description: 'Ideal for birthdays, anniversaries, and surprise parties. Comes with cake, drinks, and full-course meals.',
+    image: partyPlatterImg,
+  },
+  {
+    id: 3,
+    name: 'Family Feast',
+    category: 'Family & Friends',
+    description: 'A wholesome pack for home gatherings, weekends, and family reunions. Feeds 6–12 people.',
+    image: familyFeastImg,
+  },
+  {
+    id: 4,
+    name: 'Mega Meal',
+    category: 'Large Events',
+    description: 'Designed for big events, weddings, or group parties. Serves up to 50 guests.',
+    image: megaMealImg,
+  },
+];
+
+const Packages = () => {
+
+
+  return (
+    <div className="packages-list-container">
+      <h2 className="packages-title">Our Special Packages</h2>
+
+      <div className="packages-grid">
+        {packages.map((pack) => (
+          <div key={pack.id} className="package-card">
+            <img src={pack.image} alt={pack.name} className="package-image" />
+            <div className="package-info">
+              <h3>{pack.name}</h3>
+              <p className="category">{pack.category}</p>
+              <p className="description">{pack.description}</p>
+              <button className="order-btn">
+                Order Now
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Packages;

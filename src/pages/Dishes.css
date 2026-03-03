@@ -1,0 +1,111 @@
+.dishes-page {
+  padding: 50px 20px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dishes-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #1a365d;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dish-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.dish-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.dish-card:hover .dish-img {
+  transform: scale(1.03);
+}
+
+.dish-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.dish-name {
+  font-size: 20px;
+  margin: 0 0 8px;
+  color: #1a365d;
+  font-weight: 600;
+}
+
+.dish-description {
+  font-size: 14px;
+  color: #555;
+  flex-grow: 1;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.dish-price {
+  font-weight: 600;
+  color: #1a365d;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.dish-btn {
+  padding: 10px 16px;
+  background-color: #1a365d;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dish-btn:hover {
+  background-color: #0a192f;
+}
+
+.no-dishes-message {
+  text-align: center;
+  margin-top: 80px;
+  color: #444;
+}
+
+.no-dishes-message h1 {
+  font-size: 3rem;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.no-dishes-message p {
+  font-size: 1.2rem;
+  color: #666;
+}

@@ -1,0 +1,126 @@
+/* Dashboard Container */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f7fc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Main Content */
+  .dashboard-main {
+    flex: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+  }
+  
+  /* Header */
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  .dashboard-header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #001f3f;
+  }
+  
+  .header-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .user-info {
+    display: flex;
+    align-items: center;
+    color: #001f3f;
+  }
+  
+  .user-icon {
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+  }
+/* Sections */
+.account-section {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 2rem;
+  /* margin:auto; */
+}
+
+.account-section h2 {
+  margin-bottom: 1rem;
+  color: #1a365d;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* Forms */
+.form-section {
+  display: flex;
+  flex-direction: column;
+}
+.form-section label {
+  margin-bottom: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+.form-section input {
+  padding: 0.65rem;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.form-section button {
+  margin-top: 1rem;
+  background-color: #1a365d;
+  color: white;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.form-section button:hover {
+  background-color: #0a192f;
+}
+
+/* Feedback Message */
+.feedback-message {
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+.success-message {
+  background-color: #e6f4ea;
+  color: #2e7d32;
+  border-left: 4px solid #2e7d32;
+}
+.error-message {
+  background-color: #fcebea;
+  color: #c62828;
+  border-left: 4px solid #c62828;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .form-section button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  body {
+    @apply font-sans;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .bg-dark-blue {
+    @apply bg-[#0a192f];
+  }
+  
+  .text-gold {
+    @apply text-[#FFD700];
+  }
+  
+  /* Added custom class for bg-gold */
+  .bg-gold {
+    @apply bg-[#FFD700];
+  }
+
+  .btn-primary {
+    @apply bg-dark-blue text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all duration-300;
+  }
+
+  .dish-card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300;
+  }
+
+  .spinner {
+    @apply relative w-8 h-8 mx-auto;
+  }
+
+  .double-bounce1, .double-bounce2 {
+    @apply absolute w-full h-full rounded-full bg-gold opacity-60;
+    animation: sk-bounce 2.0s infinite ease-in-out;
+  }
+
+  .double-bounce2 {
+    animation-delay: -1.0s;
+  }
+
+  .processing-bar {
+    @apply w-full h-2 bg-gray-200 rounded-full overflow-hidden;
+  }
+
+  .processing-progress {
+    @apply h-full bg-gold transition-all duration-1000;
+  }
+}
+
+@layer utilities {
+  .splash-screen {
+    @apply bg-gradient-to-br from-[#0a192f] to-[#1a365d];
+  }
+
+  @keyframes sk-bounce {
+    0%, 100% { 
+      transform: scale(0.0);
+    }
+    50% { 
+      transform: scale(1.0);
+    }
+  }
+
+  .slide-in {
+    animation: slideIn 0.3s ease-out;
+  }
+
+  @keyframes slideIn {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}

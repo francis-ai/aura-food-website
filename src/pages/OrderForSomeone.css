@@ -1,0 +1,124 @@
+.order-for-someone-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f8fafc;
+  }
+  
+  .page-title {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .order-form {
+    background: rgb(189, 187, 187);
+    border-radius: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  
+  .form-fields {
+    display: grid;
+    gap: 1.5rem;
+  }
+  
+  .map-section {
+    position: relative;
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+  
+  .map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .map-header h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 1.2rem;
+  }
+  
+  .current-location-btn {
+    background: #3b82f6;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+  }
+  
+  .current-location-btn:hover {
+    background: #2563eb;
+  }
+  
+  .current-location-btn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+  }
+  
+  .map-container {
+    height: 500px;
+    border-radius: 0.5rem;
+    z-index: 0;
+  }
+  
+  .map-placeholder {
+    position: relative;
+    height: 500px;
+  }
+  
+  .map-placeholder p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Existing form field styles from previous version */
+  /* Add responsive styles */
+  @media (max-width: 1024px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .map-container {
+      height: 400px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .order-for-someone-page {
+      padding: 1rem;
+    }
+  
+    .form-grid {
+      padding: 1rem;
+      gap: 1rem;
+    }
+  
+    .map-container {
+      height: 300px;
+    }
+  }
